@@ -1,0 +1,17 @@
+name = "ai-news-collector"
+compatibility_date = "2024-12-01"
+pages_build_output_dir = ".svelte-kit/cloudflare"
+
+# 環境変数（本番環境用）
+# 以下の変数はCloudflare Dashboardまたはwrangler secretコマンドで設定してください
+# - PUBLIC_SUPABASE_URL
+# - PUBLIC_SUPABASE_ANON_KEY
+# - CRON_SECRET
+
+# 開発用の環境変数設定例
+# [vars]
+# PUBLIC_SUPABASE_URL = "your-supabase-url"
+# PUBLIC_SUPABASE_ANON_KEY = "your-anon-key"
+# CRON_SECRET = "your-cron-secret"
+
+# Note: クローリングの定期実行はSupabase pg_cronで設定済みです

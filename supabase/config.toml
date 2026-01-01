@@ -1,0 +1,5 @@
+# Supabase Edge Functions設定
+project_id = "kxcnjwqhhhlawddzjtou"
+
+[functions.crawl-sites]
+verify_jwt = false
